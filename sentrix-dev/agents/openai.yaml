@@ -1,0 +1,4 @@
+interface:
+  display_name: "Sentrix 开发规范 v1"
+  short_description: "在 Sentrix 工作区安全接入并读取开发规范，核对自测、建库影响和 PR 证据"
+  default_prompt: "请用 $sentrix-dev 将开发规范接入当前 Sentrix 产品仓库，校验并回读规范，说明本项目应执行的检查和提交要求。"
